@@ -11,17 +11,6 @@ El sistema de **Registraduria** es una aplicacion Spring Boot que gestiona el re
 
 La respuesta del sistema indica si el registro fue `VALID`, `DUPLICATED`, `UNDERAGE`, `DEAD` o `INVALID`, acompanado del codigo HTTP correspondiente.
 
-## Miembros del equipo
-
-Ver archivo `integrantes.txt` en la raiz del repositorio.
-
-| Nombre | Correo institucional |
-|--------|----------------------|
-| [Nombre completo] | [correo@unisabana.edu.co] |
-
-**Curso:** Testing y Validacion de Software  
-**Programa:** Maestria en Ingenieria de Software  
-**Universidad de La Sabana** — 2025
 
 ## Resumen de resultados
 
