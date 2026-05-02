@@ -18,7 +18,7 @@ El reporte HTML se encuentra en: `registraduria/target/site/jacoco/index.html`
 | Paquete `application` | >= 70% | **90%** | Cumplido |
 | Paquete `delivery` | >= 70% | **82%** | Cumplido |
 
-![Reporte JaCoCo - 89% cobertura global](../evidencias/evidencia-jacoco-cobertura.png)
+![Reporte JaCoCo - 89% cobertura global](evidencias/evidencia-jacoco-cobertura.png)
 
 ### Analisis de clases no cubiertas
 

@@ -51,7 +51,7 @@ POST http://localhost:8080/register
 }
 ```
 
-![200 OK - VALID](../evidencias/evidencia-200-valid.png)
+![200 OK - VALID](evidencias/evidencia-400-invalid-id.png)
 
 ### 2. Persona duplicada — 409 CONFLICT
 
@@ -66,7 +66,7 @@ POST http://localhost:8080/register
 }
 ```
 
-![409 CONFLICT - DUPLICATED](../evidencias/evidencia-409-duplicated.png)
+![409 CONFLICT - DUPLICATED](evidencias/evidencia-409-duplicated.png)
 
 ### 3. Menor de edad — 422 UNPROCESSABLE
 
@@ -81,7 +81,7 @@ POST http://localhost:8080/register
 }
 ```
 
-![422 UNPROCESSABLE - UNDERAGE](../evidencias/evidencia-422-underage.png)
+![422 UNPROCESSABLE - UNDERAGE](evidencias/evidencia-422-underage.png)
 
 ### 4. Persona fallecida — 422 UNPROCESSABLE
 
@@ -96,7 +96,7 @@ POST http://localhost:8080/register
 }
 ```
 
-![422 UNPROCESSABLE - DEAD](../evidencias/evidencia-422-dead.png)
+![422 UNPROCESSABLE - DEAD](evidencias/evidencia-422-dead.png)
 
 ### 5. ID invalido — 400 BAD REQUEST
 
@@ -111,7 +111,7 @@ POST http://localhost:8080/register
 }
 ```
 
-![400 BAD REQUEST - ID invalido](../evidencias/evidencia-400-invalid-id.png)
+![400 BAD REQUEST - ID invalido](evidencias/evidencia-400-invalid-id.png)
 
 ### 6. Genero invalido — 400 BAD REQUEST
 
@@ -126,7 +126,7 @@ POST http://localhost:8080/register
 }
 ```
 
-![400 BAD REQUEST - Genero invalido](../evidencias/evidencia-400-invalid-gender.png)
+<!-- Imagen no disponible: evidencia-400-invalid-gender.png -->
 
 ### 7. Campos faltantes — 400 BAD REQUEST
 
@@ -137,7 +137,7 @@ POST http://localhost:8080/register
 }
 ```
 
-![400 BAD REQUEST - Campos faltantes](../evidencias/evidencia-400-missing-fields.png)
+<!-- Imagen no disponible: evidencia-400-missing-fields.png -->
 
 ## Ejecucion con Newman
 
