@@ -67,4 +67,4 @@ El caso de uso `Registry` envuelve la excepcion en un `IllegalStateException`, l
 
 ## Archivo de pruebas
 
-`RegistryTest.java` — [ver codigo en el repositorio](https://github.com/juanfwll/TYVS-Taller_Pruebas_Integracion/blob/main/registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryTest.java)
+`RegistryTest.java`

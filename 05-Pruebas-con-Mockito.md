@@ -70,4 +70,4 @@ Este enfoque es util cuando se necesita un doble de prueba mas realista que un m
 
 ## Archivo de pruebas
 
-`RegistryWithMockTest.java` — [ver codigo en el repositorio](https://github.com/juanfwll/TYVS-Taller_Pruebas_Integracion/blob/main/registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryWithMockTest.java)
+`RegistryWithMockTest.java`

@@ -18,7 +18,7 @@ El reporte HTML se encuentra en: `registraduria/target/site/jacoco/index.html`
 | Paquete `application` | >= 70% | **90%** | Cumplido |
 | Paquete `delivery` | >= 70% | **82%** | Cumplido |
 
-![Reporte JaCoCo - 89% cobertura global](evidencia-jacoco-cobertura.png)
+![Reporte JaCoCo - 89% cobertura global](../evidencias/evidencia-jacoco-cobertura.png)
 
 ### Analisis de clases no cubiertas
 
@@ -84,8 +84,8 @@ La coleccion de Postman se ejecuto con Newman:
 
 ## Archivos de pruebas
 
-| Archivo | Tipo | Codigo |
-|---------|------|--------|
-| `RegistryTest.java` | H2 Integration | [ver](../registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryTest.java) |
-| `RegistryWithMockTest.java` | Mockito | [ver](../registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryWithMockTest.java) |
-| `RegistryControllerIT.java` | HTTP System | [ver](../registraduria/src/test/java/edu/unisabana/tyvs/registry/delivery/rest/RegistryControllerIT.java) |
+| Archivo | Tipo |
+|---------|------|
+| `RegistryTest.java` | H2 Integration |
+| `RegistryWithMockTest.java` | Mockito |
+| `RegistryControllerIT.java` | HTTP System |
