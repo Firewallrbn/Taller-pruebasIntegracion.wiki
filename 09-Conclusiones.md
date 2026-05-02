@@ -47,9 +47,9 @@ Los mocks son ideales para **probar logica de negocio aislada** y **simular fall
 
 ## Codigo relacionado
 
-| Archivo | Codigo |
-|---------|--------|
-| `Registry.java` (caso de uso) | [ver](../registraduria/src/main/java/edu/unisabana/tyvs/registry/application/usecase/Registry.java) |
-| `RegistryController.java` (endpoint) | [ver](../registraduria/src/main/java/edu/unisabana/tyvs/registry/delivery/rest/RegistryController.java) |
-| `RegistryRepository.java` (persistencia) | [ver](../registraduria/src/main/java/edu/unisabana/tyvs/registry/infrastructure/persistence/RegistryRepository.java) |
-| `PersonDTO.java` (validaciones) | [ver](../registraduria/src/main/java/edu/unisabana/tyvs/registry/domain/model/rq/PersonDTO.java) |
+| Archivo |
+|---------|
+| `Registry.java` (caso de uso) |
+| `RegistryController.java` (endpoint) |
+| `RegistryRepository.java` (persistencia) |
+| `PersonDTO.java` (validaciones) |

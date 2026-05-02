@@ -25,8 +25,8 @@
 
 ## Archivos de pruebas
 
-| Archivo | Casos | Codigo |
-|---------|-------|--------|
-| `RegistryTest.java` | 9 | [ver](../registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryTest.java) |
-| `RegistryWithMockTest.java` | 3 | [ver](../registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryWithMockTest.java) |
-| `RegistryControllerIT.java` | 7 | [ver](../registraduria/src/test/java/edu/unisabana/tyvs/registry/delivery/rest/RegistryControllerIT.java) |
+| Archivo | Casos |
+|---------|-------|
+| `RegistryTest.java` | 9 |
+| `RegistryWithMockTest.java` | 3 |
+| `RegistryControllerIT.java` | 7 |

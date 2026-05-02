@@ -26,8 +26,8 @@
 
 ## Archivos relacionados
 
-| Tipo | Archivo | Codigo |
-|------|---------|--------|
-| Unitaria | `RegistryWithMockTest.java` | [ver](../registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryWithMockTest.java) |
-| Integracion (H2) | `RegistryTest.java` | [ver](../registraduria/src/test/java/edu/unisabana/tyvs/registry/application/usecase/RegistryTest.java) |
-| Sistema (HTTP) | `RegistryControllerIT.java` | [ver](../registraduria/src/test/java/edu/unisabana/tyvs/registry/delivery/rest/RegistryControllerIT.java) |
+| Tipo | Archivo |
+|------|--------|
+| Unitaria | `RegistryWithMockTest.java` |
+| Integracion (H2) | `RegistryTest.java` |
+| Sistema (HTTP) | `RegistryControllerIT.java` |
